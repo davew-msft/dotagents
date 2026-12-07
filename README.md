@@ -46,10 +46,10 @@ flowchart TB
     journey ~~~ governance
 
     %% TODO: replace each "#" with the real link to that section/doc
-    click demo "./cowork-demo/README.md" "Cowork Conversational AI Demo"
+    click demo href "https://github.com/davew-msft/dotagents/blob/main/cowork-demo/README.md" "Cowork Conversational AI Demo"
     click prompts "#" "Prompts"
     click skills "#" "Skills"
-    click cda "https://github.com/davew-msft/vibe-analytics" "Conversational Data Analytics"
+    click cda href "https://github.com/davew-msft/vibe-analytics" "Conversational Data Analytics" _blank
     click team "#" "Scaling Personal Productivity to the Team"
     click enterprise "#" "Scaling to the Enterprise"
     click governance "#" "Governance"
