@@ -27,9 +27,9 @@ I have this repo broken down into sections that roughly map to a journey that an
 
 ```mermaid
 flowchart TB
-    subgraph journey["The Journey"]
+    subgraph journey["<b>The Journey</b>"]
         direction LR
-        subgraph foundational["Personal Productivity/ <br/>Foundational Concepts"]
+        subgraph foundational["<b>Personal Productivity /<br/>Foundational Concepts</b>"]
             direction TB
             demo["Cowork Conversational AI Demo"]
             prompts["Helpful Prompt Tips/Tricks"]
@@ -54,14 +54,15 @@ flowchart TB
     click enterprise "#" "Scaling to the Enterprise"
     click governance "#" "Governance"
 
-    classDef stage fill:#fff9e3,stroke:#ff9800,color:#111
-    classDef item fill:#e8f4f8,stroke:#2196ff,color:#111
-    classDef gov fill:#ffdb00,stroke:#555,color:#111
+    classDef stage fill:#fff9e3,stroke:#ff9800,stroke-width:2px,color:#111
+    classDef item fill:#e8f4f8,stroke:#2196ff,stroke-width:2px,color:#111
+    classDef gov fill:#ffdb00,stroke:#555,stroke-width:2px,color:#111
     class team,enterprise stage
     class demo,prompts,skills,cda item
     class governance gov
-    style journey fill:#fafafa,stroke:#999
-    style foundational fill:#e8f4f8,stroke:#2196ff
+    style journey fill:#fafafa,stroke:#999,color:#111
+    style foundational fill:#e8f4f8,stroke:#2196ff,color:#111
+    linkStyle 3,4 stroke:#333,stroke-width:2px
 ```
 
 _Just in case the links in the mermaid chart don't render..._  
