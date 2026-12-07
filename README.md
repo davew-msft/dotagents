@@ -48,7 +48,7 @@ flowchart TB
     %% TODO: replace each "#" with the real link to that section/doc
     click demo href "https://github.com/davew-msft/dotagents/blob/main/cowork-demo/README.md" "Cowork Conversational AI Demo"
     click prompts "#" "Prompts"
-    click skills "#" "Skills"
+    click skills "https://github.com/davew-msft/dotagents/blob/main/tips-tricks/README.md" "Skills"
     click cda href "https://github.com/davew-msft/vibe-analytics" "Conversational Data Analytics" _blank
     click team "#" "Scaling Personal Productivity to the Team"
     click enterprise "#" "Scaling to the Enterprise"
@@ -69,7 +69,7 @@ _Just in case the links in the mermaid chart don't render..._
 
 * Personal Productivity & Foundational Concepts
   * [Cowork Conversational AI Demo](./cowork-demo/README.md)
-  * [Helpful Prompt Tips & Tricks]()
+  * [Helpful Prompt Tips & Tricks](./tips-tricks/README.md):  including how to get vscode/ghcp setup and working for you.  
   * [Useful Skills]()
   * [Conversational Data Analytics (Vibe Analytics)](https://github.com/davew-msft/vibe-analytics)
 * Scaling Personal Productivity to the Team

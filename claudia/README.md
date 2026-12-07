@@ -11,3 +11,6 @@ I have various assistants that serve certain personas.  One that handles Fabric 
 ## The Agent Design Pattern
 
 [Agent Design Pattern](../agent-pattern/README.md):  follow this for the general pattern to built a custom agent conversationally.  
+
+
+see subfolder

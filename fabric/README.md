@@ -1,9 +1,18 @@
 # Fabric AI-assisted development notes
 
+## Build a Fabric Teammate/Rubberduck
+
+Treating skills as runbooks for teams reveals why this sociotechnical movement is happening: a skill is a new kind
+of documentation, readable by humans and executable by agents at the same time. In the old paradigm, a tip
+shared in a meeting would evaporate, a wiki page would maybe survive but rot. A skill, on the other hand,
+survives, runs, and fails visibly the day it goes stale, which is more than you can say for any runbook your
+company currently maintains.
+
 ## Links
 
 * [Fabric skills](https://github.com/microsoft/skills-for-fabric)
 * for Fabric:  fabric-ai-toolkit
+* [Demo Vibe Coded App](https://github.com/Azure-Samples/agentic-app-with-fabric/blob/main/README.md):  this is pre-Rayfin/Fabric Apps.  It shows how someone thought thru vibe coding a banking app using just the services in Fabric.  It has a `devcontainer` that will run locally.  What is missing:  the ENTIRE solution was vibe coded using something akin to spec-kit.  What they should've done is checked in all of the prompts that they used (to show the thought processes/progression) to build the solution.  Still, in gives you a feel for what you can build with just vibe coding if you take your time and think incrementally.  
 
 
 ## Fabric Apps
