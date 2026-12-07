@@ -1,5 +1,7 @@
 # Tips and Tricks for Better Conversational AI
 
+> Here is a quick way to instantly write better skills.  When you are conversing with cowork/ghcp simply say "I want to follow the skill writing best practices in this file."  Then, over time, improve this set of skills for YOU.  
+
 ## Getting vscode/github copilot setup
 
 Not every company will pay for you to leverage AI tools. 
@@ -8,6 +10,22 @@ Not every company will pay for you to leverage AI tools.
 * [this has a pretty good overview](https://vibehub.microsoft.com/app/learning-labs-github-copilot-job-aid) of how to set this up.  
 
 The other option is the [GitHub Copilot App](https://github.com/github/app/blob/main/README.md).  This is very popular and is kinda a cross between cowork and ghcp/vscode.  I don't use it personally, but others love it and is worth investigating.  
+
+## CRIT Prompts
+
+When you initially begin prompting...think of CRIT prompts.  I use these everywhere in my [Vibe Analytics Repo](https://github.com/davew-msft/vibe-analytics).  See examples there.  
+
+CRIT Prompts consist of:  
+
+* **Context**: What's the business situation?  Be as verbose as possible initially.  The more "context" the better.  
+* **Role**: What is the persona you want the LLM/AI to play? (data scientist, data engineer, marketing analyst).  The more specific you are, the better the conversations will be. Examples:
+  * You are a data scientist with 10 years of experience in manufacturing...
+  * You are a data analyst, skilled in Exploratory Data Analysis, statistics, and Design of Experiments (I have other examples throughout the repo)
+* **Interview**: Tell the AI the role you play and tell it to "interview me", we want to have a conversation about the problem. 
+  * This solves the sophistry and sycophancy problems with LLMs. While we want the LLMs to overcome OUR biases, we also don't want to introduce the LLMs possible biases into our reasoning.
+  * One sure-fire way to ENSURE an LLM doesn't steer you in the wrong direction is to always say something like "This is my problem, give me 5 ideas on how to solve it and we will explore them together."
+  * I call this thinking a meta-layer higher. (see below)
+* **Task**: What decisions do you need to make?  This is the goal/outcome of the AI interaction.  
 
 ## _Think a Metalayer Higher_
 
@@ -30,7 +48,52 @@ If your agent, skill, or prompt does something suboptimally, don't fix the agent
 
 ### ...Associated to this..."ask for the rationale"
 
-If your agent, skill, or prompt writes bad code, gives a suboptimal output, uses the wrong coding standard, etc, always **ask for the rationale** rather than directly asking for a correction—this might lead to the discovery of an incorrect decision within your skill.    
+If your agent, skill, or prompt writes bad code, gives a suboptimal output, uses the wrong coding standard, etc, always **ask for the rationale** rather than directly asking for a correction—this might lead to the discovery of an incorrect decision within your skill.  
+
+## Tips to Write Better Skills
+
+Do research first:  
+
+1. Determine WHAT data you need
+
+    * Inherit or build the access skill first. Start from connectors and plugins others already maintain, such as Microsoft 365 mail, calendar and Teams, Salesforce connectors/SDKs/APIs/MCPs, Fabric IQ. Getting access to the data you need is always the biggest challenge
+
+In the first prompt:  
+
+1. Map the process. Write the operational process as stages and hand-offs. Each hand-off is a candidate skill boundary.
+
+2. Name the systems of record in the prompt. List where the data lives after doing 1. above.  
+    * Sometimes the same data lives in a sharepoint list AND your email.  Decide which data source is the "real truth". 
+
+On subsequent iterations:  
+
+3. Add skills that process the data one step at a time. Each one gets one job and a fixed output.  
+    * Prefer that each skill/step keep it's output in human-readable markdown files.  This is helpful for _restartability_ if a skill/agent fails midway thru.  
+    * Example:  "Don't say, read this sharepoint list and summarize it in an email to me."  Instead have a summarization skill that outputs md files and then have a generic "email" skill that emails the md file.  
+    * Think like a software developer who builds reusable components/classes/functions to maintain SRP.  This leads to...
+
+4. Package collections of skills as a plugin.  Skills will refer to other skills and they need to be packaged together when they are shared with other teammates.  
+
+5. Fence the neighbors. If an agent/cowork is picking the wrong skill tell it to modify the skill such that there is no confusion.  _Do NOT use this skill for ... use X instead” line.
+
+General guidance: 
+
+6. Gate every write. Agents should be read-only initially. Only with time and testing do you want writes to occur.  Prefer email drafts instead of email sends.  Writes need a preview and an approval step to maintain "human-in-the-loop".
+
+
+Continuous Improvement:  
+
+7. Validate, score, retire. Test with real prompts, including prompts that should not trigger it. 
+
+8. Maintain a Quality Report that self-evaulates the skill.  Keep the quality report, and delete superseded versions. TODO:  write more about how I do this with my example.  
+
+9. Consider adding a Recursive Self-Improvement skill to every skill.  TODO:  I have the pattern for this elsewhere.  This feedback mechanism can be reviewed later and can propose better ways to handle a workflow.  
+    * This also functions as "memory" that the skill can refer to on subsequent calls.  
+
+10. Add a personalization layer.  Everyone will want to use the same skill but customize it for their "voice" and workstyle.  These skills can be injected at runtime so everyone maintains the base level skill.  TODO:  I have a pattern for this.  
+
+11. _Progressive Disclosure_.  Keep skills lean.  When cowork/ghcp are determining when to run a skill, only the YAML front matter is loaded into the context window, so theoretically there is no character limit to a skill file.  However, you can call "reference skills" within the skill that will give supporting information.  This is a great reusability trick too.  This is called _progressive disclosure_.  
+
 
 ## Links
 

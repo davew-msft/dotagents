@@ -99,4 +99,3 @@ Other Topics:
   * this gives the general framework to build any _AI assistant_.  
 
 -------------
-TODO:  finish Claudia
