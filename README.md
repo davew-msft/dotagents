@@ -37,8 +37,14 @@ flowchart TB
             cda["Conversational Data Analytics<br/>(Vibe Analytics)"]
             demo ~~~ prompts ~~~ skills ~~~ cda
         end
-        team["Scaling Personal Productivity<br/>to the Team"]
-        enterprise["Scaling to the Enterprise"]
+        subgraph team["<b>Scaling Personal Productivity<br/>to the Team</b>"]
+            direction TB
+            teammate["Build a 'Teammate' Agent"]
+        end
+        subgraph enterprise["<b>Scaling to the<br/>Enterprise</b>"]
+            direction TB
+            foundry["Migrating a Cowork Skill to<br/>a Foundry Hosted Agent"]
+        end
         foundational --> team --> enterprise
     end
 
@@ -50,18 +56,22 @@ flowchart TB
     click prompts href "https://github.com/davew-msft/dotagents/blob/main/tips-tricks/README.md" "Prompts"
     click skills href "#" "Skills"
     click cda href "https://github.com/davew-msft/vibe-analytics" "Conversational Data Analytics" _blank
-    click team "#" "Scaling Personal Productivity to the Team"
-    click enterprise "#" "Scaling to the Enterprise"
+    click teammate href "#" "Build a Teammate Agent"
+    click foundry href "https://github.com/davew-msft/dotagents/blob/main/foundry-hosted/README.md" "Migrating a Cowork skill to a Foundry Hosted Agent"
     click governance "#" "Governance"
 
-    classDef stage fill:#fff9e3,stroke:#ff9800,stroke-width:2px,color:#111
+    classDef stage fill:#fff8e1,stroke:#e65100,stroke-width:2px,color:#111
+    classDef enterpriseItem fill:#f5f0fb,stroke:#5e35b1,stroke-width:2px,color:#111
     classDef item fill:#e8f4f8,stroke:#2196ff,stroke-width:2px,color:#111
     classDef gov fill:#ffdb00,stroke:#555,stroke-width:2px,color:#111
-    class team,enterprise stage
+    class teammate stage
+    class foundry enterpriseItem
     class demo,prompts,skills,cda item
     class governance gov
     style journey fill:#fafafa,stroke:#999,color:#111
     style foundational fill:#e8f4f8,stroke:#2196ff,color:#111
+    style team fill:#ffe0b2,stroke:#e65100,stroke-width:2px,color:#111
+    style enterprise fill:#e1d5f0,stroke:#5e35b1,stroke-width:2px,color:#111
     linkStyle 3,4 stroke:#333,stroke-width:2px
 ```
 
@@ -73,7 +83,9 @@ _Just in case the links in the mermaid chart don't render..._
   * [Useful Skills]()
   * [Conversational Data Analytics (Vibe Analytics)](https://github.com/davew-msft/vibe-analytics)
 * Scaling Personal Productivity to the Team
+  * [Build a "Teammate" Agent]()
 * Scaling to the Enterprise
+  * [Migrating a cowork skill to a Foundry Hosted Agent](./foundry-hosted/README.md)
 * Governance
 
 Other Topics:  
