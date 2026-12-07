@@ -54,7 +54,7 @@ flowchart TB
     %% TODO: replace each "#" with the real link to that section/doc
     click demo href "https://github.com/davew-msft/dotagents/blob/main/cowork-demo/README.md" "Cowork Conversational AI Demo"
     click prompts href "https://github.com/davew-msft/dotagents/blob/main/tips-tricks/README.md" "Prompts"
-    click skills href "#" "Skills"
+    click skills href "https://github.com/davew-msft/dotagents/blob/main/skills-list/README.md" "Skills"
     click cda href "https://github.com/davew-msft/vibe-analytics" "Conversational Data Analytics" _blank
     click teammate href "#" "Build a Teammate Agent"
     click foundry href "https://github.com/davew-msft/dotagents/blob/main/foundry-hosted/README.md" "Migrating a Cowork skill to a Foundry Hosted Agent"
@@ -80,7 +80,7 @@ _Just in case the links in the mermaid chart don't render..._
 * Personal Productivity & Foundational Concepts
   * [Cowork Conversational AI Demo](./cowork-demo/README.md)
   * [Helpful Prompt Tips & Tricks](./tips-tricks/README.md):  including how to get vscode/ghcp setup and working for you.  
-  * [Useful Skills]()
+  * [Useful Skills](./skills-list/README.md):  skills, etc that I find really interesting
   * [Conversational Data Analytics (Vibe Analytics)](https://github.com/davew-msft/vibe-analytics)
 * Scaling Personal Productivity to the Team
   * [Build a "Teammate" Agent]()
@@ -93,6 +93,7 @@ Other Topics:
 
 * [Fabric:  Skills, tips/tricks, etc](./fabric/README.md)
   * things that are useful for folks using Fabric
+  * [Fabric Apps (Rayfin) Information](./fabric-apps/README.md)
 * [Building Claudia](./claudia/README.md)
   * my overall AI assistant
   * this gives the general framework to build any _AI assistant_.  
