@@ -47,8 +47,8 @@ flowchart TB
 
     %% TODO: replace each "#" with the real link to that section/doc
     click demo href "https://github.com/davew-msft/dotagents/blob/main/cowork-demo/README.md" "Cowork Conversational AI Demo"
-    click prompts "#" "Prompts"
-    click skills href "https://github.com/davew-msft/dotagents/blob/main/tips-tricks/README.md" "Skills"
+    click prompts href "https://github.com/davew-msft/dotagents/blob/main/tips-tricks/README.md" "Prompts"
+    click skills href "#" "Skills"
     click cda href "https://github.com/davew-msft/vibe-analytics" "Conversational Data Analytics" _blank
     click team "#" "Scaling Personal Productivity to the Team"
     click enterprise "#" "Scaling to the Enterprise"
