@@ -1,8 +1,88 @@
 # dotagents
 
-A collection of useful scripts/tips/tricks for AI-assisted coding.  
+A collection of useful scripts/tips/tricks for AI-assisted coding using the _cowork skills_ model.  Roughly, I call this _conversational AI_.  
 
-I have this repo broken down into sections
+**Start here:**  skip to [How this repo is broken down](#how-this-repo-is-broken-down) and begin with _Foundational Concepts_ -- see a demo first, then work your way right.  Everything below is the _why_.  
 
-* [Skills, tips/tricks, for Fabric](./fabric/README.md)
-* [Building Claudia](./claudia/README.md):  my AI coding assistant
+> This is merely a collection useful things I've discovered.  Listen, all this stuff is relatively new and everyone is learning.  I have no idea if things in this repo will even work in a year -- or are even the BEST way to solve these things.  
+
+> Don't get frustrated if you can't follow along when you build this stuff yourself.  **It's highly likely that my ideas are wrong anyway.**  We are all on a journey.  _Crawl, walk, run_.  Build some of these things yourself and figure out what works for YOU and your team.  Don't let perfection be the enemy of _good enuff_.  
+
+## What is _conversational AI_?  
+
+Tools like mscowork, Claude (Cowork/Code), and github copilot/vscode are really _conversational AI_.  What does that mean?  
+
+1. These tools and the thought processes work REGARDLESS of the business problem/use case and the _persona_ (developer, business user, data scientist, analyst).  If everyone uses the same thought processes and conversational AI, then a solution can scale from personal productivity all the way to enterprise agent.
+2. _Conversational AI_ tools are not cheap.  I call this _The Tax_ or _The Convenience Premium_.  Raw LLM calls consume tokens, but _cowork-style_ calls generally incur _credits_ which are more expensive than raw tokens.  You are paying for the convenience of a business user (or anyone) being able to build a solution QUICKLY without getting the AI CoE team or a developer involved.  This encourages experimentation and _Lean Management-style_ principles such as continuous learning, continuous improvement, and fail-fast.  However, this now means governance is more important than ever.    
+
+> Given 1 and 2 \, this means that a business user can build as much as they can in the tool of their choice and then scale it later.  This is the fundamental change with _conversational AI_ vs previous attempts at Enterprise Adoption of AI.  Forward-thinking companies can deploy these (ahem) expensive tools and, with a modicum of training and direction (which is this point of this repo) and some governance, can really transform their organization quickly.  [I wrote a LI article](https://www.linkedin.com/pulse/better-ways-scale-ai-your-company-dave-wentzel-gpvbc/) on this "progression".  Think of it roughly this way:  
+
+![alt text](./img/progression.png)
+>...or maybe this way...
+![alt text](./img/progression2.png)
+
+## How this repo is broken down
+
+I have this repo broken down into sections that roughly map to a journey that an organization/persona can use to learn about conversational AI.  
+
+```mermaid
+flowchart TB
+    subgraph journey["The Journey"]
+        direction LR
+        subgraph foundational["Personal Productivity/ <br/>Foundational Concepts"]
+            direction TB
+            demo["Cowork Conversational AI Demo"]
+            prompts["Helpful Prompt Tips/Tricks"]
+            skills["Useful Skills"]
+            cda["Conversational Data Analytics<br/>(Vibe Analytics)"]
+            demo ~~~ prompts ~~~ skills ~~~ cda
+        end
+        team["Scaling Personal Productivity<br/>to the Team"]
+        enterprise["Scaling to the Enterprise"]
+        foundational --> team --> enterprise
+    end
+
+    governance["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Governance&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
+    journey ~~~ governance
+
+    %% TODO: replace each "#" with the real link to that section/doc
+    click demo "./cowork-demo/README.md" "Cowork Conversational AI Demo"
+    click prompts "#" "Prompts"
+    click skills "#" "Skills"
+    click cda "https://github.com/davew-msft/vibe-analytics" "Conversational Data Analytics"
+    click team "#" "Scaling Personal Productivity to the Team"
+    click enterprise "#" "Scaling to the Enterprise"
+    click governance "#" "Governance"
+
+    classDef stage fill:#fff9e3,stroke:#ff9800,color:#111
+    classDef item fill:#e8f4f8,stroke:#2196ff,color:#111
+    classDef gov fill:#ffdb00,stroke:#555,color:#111
+    class team,enterprise stage
+    class demo,prompts,skills,cda item
+    class governance gov
+    style journey fill:#fafafa,stroke:#999
+    style foundational fill:#e8f4f8,stroke:#2196ff
+```
+
+_Just in case the links in the mermaid chart don't render..._  
+
+* Personal Productivity & Foundational Concepts
+  * [Cowork Conversational AI Demo](./cowork-demo/README.md)
+  * [Helpful Prompt Tips & Tricks]()
+  * [Useful Skills]()
+  * [Conversational Data Analytics (Vibe Analytics)](https://github.com/davew-msft/vibe-analytics)
+* Scaling Personal Productivity to the Team
+* Scaling to the Enterprise
+* Governance
+
+Other Topics:  
+
+
+* [Fabric:  Skills, tips/tricks, etc](./fabric/README.md)
+  * things that are useful for folks using Fabric
+* [Building Claudia](./claudia/README.md)
+  * my overall AI assistant
+  * this gives the general framework to build any _AI assistant_.  
+
+-------------
+TODO:  finish Claudia
