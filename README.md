@@ -60,7 +60,7 @@ flowchart TB
                 govSpacer["Cowork Conversational AI Demo"]
             end
             subgraph govRightColumn[" "]
-                governanceAgent["Build a CoE 'Governance' Agent<br/>(WIP)"]
+                governanceAgent["Build a CoE 'Governance' Agent<br/>"]
             end
             govLeftColumn ~~~ govCenterColumn ~~~ govRightColumn
         end
@@ -75,6 +75,7 @@ flowchart TB
     click teammate href "#" "Build a Teammate Agent"
     click foundry href "https://github.com/davew-msft/dotagents/blob/main/foundry-hosted/README.md" "Migrating a Cowork skill to a Foundry Hosted Agent"
     click usagePolicy href "https://github.com/davew-msft/dotagents/blob/main/skills-list/ai-policy.md" "How to Build an AI Usage Policy for Your Company"
+    click governanceAgent href "https://github.com/davew-msft/dotagents/blob/main/governance-agent/README.md" "Build a CoE Governance Agent"
 
     classDef stage fill:#fff8e1,stroke:#e65100,stroke-width:2px,color:#111
     classDef enterpriseItem fill:#f5f0fb,stroke:#5e35b1,stroke-width:2px,color:#111
@@ -109,7 +110,7 @@ _Just in case the links in the mermaid chart don't render..._
   * [Migrating a cowork skill to a Foundry Hosted Agent](./foundry-hosted/README.md)
 * Governance
   * [How to Build an AI Usage Policy for Your Company](./skills-list/ai-policy.md) that follows the best practices of this repo
-  * [Build a CoE "Governance" Agent]() that follows the best practices of this repo
+  * [Build a CoE "Governance" Agent](./governance-agent/README.md) that follows the best practices of this repo.  
 
 Other Topics:  
 
