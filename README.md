@@ -28,41 +28,44 @@ I have this repo broken down into sections that roughly map to a journey that an
 ```mermaid
 flowchart TB
     subgraph journey["<b>The Journey</b>"]
-        direction LR
-        subgraph foundational["<b>Personal Productivity /<br/>Foundational Concepts</b>"]
-            direction TB
-            demo["Cowork Conversational AI Demo"]
-            prompts["Helpful Prompt Tips/Tricks"]
-            skills["Useful Skills"]
-            cda["Conversational Data Analytics<br/>(Vibe Analytics)"]
-            demo ~~~ prompts ~~~ skills ~~~ cda
+        direction TB
+        subgraph journeyStages[" "]
+            direction LR
+            subgraph foundational["<b>Personal Productivity /<br/>Foundational Concepts</b>"]
+                direction TB
+                demo["Cowork Conversational AI Demo"]
+                prompts["Helpful Prompt Tips/Tricks"]
+                skills["Useful Skills"]
+                cda["Conversational Data Analytics<br/>(Vibe Analytics)"]
+                demo ~~~ prompts ~~~ skills ~~~ cda
+            end
+            subgraph team["<b>Scaling Personal Productivity<br/>to the Team</b>"]
+                direction TB
+                teammate["Build a 'Teammate' Agent"]
+            end
+            subgraph enterprise["<b>Scaling to the<br/>Enterprise</b>"]
+                direction TB
+                foundry["Migrating a Cowork Skill to<br/>a Foundry Hosted Agent"]
+            end
+            foundational --> team --> enterprise
         end
-        subgraph team["<b>Scaling Personal Productivity<br/>to the Team</b>"]
-            direction TB
-            teammate["Build a 'Teammate' Agent"]
-        end
-        subgraph enterprise["<b>Scaling to the<br/>Enterprise</b>"]
-            direction TB
-            foundry["Migrating a Cowork Skill to<br/>a Foundry Hosted Agent"]
-        end
-        foundational --> team --> enterprise
-    end
 
-    subgraph governanceLane["<b>Governance</b>"]
-        direction LR
-        %% Invisible columns preserve the full-width lane and horizontal layout.
-        subgraph govLeftColumn[" "]
-            usagePolicy["How to Build an AI Usage Policy<br/>for Your Company"]
+        subgraph governanceLane["<b>Governance</b>"]
+            direction LR
+            %% Invisible columns preserve the full-width lane and horizontal layout.
+            subgraph govLeftColumn[" "]
+                usagePolicy["How to Build an AI Usage Policy<br/>for Your Company"]
+            end
+            subgraph govCenterColumn[" "]
+                govSpacer["Cowork Conversational AI Demo"]
+            end
+            subgraph govRightColumn[" "]
+                governanceAgent["Build a CoE 'Governance' Agent<br/>(WIP)"]
+            end
+            govLeftColumn ~~~ govCenterColumn ~~~ govRightColumn
         end
-        subgraph govCenterColumn[" "]
-            govSpacer["Cowork Conversational AI Demo"]
-        end
-        subgraph govRightColumn[" "]
-            governanceAgent["Build a CoE 'Governance' Agent<br/>(WIP)"]
-        end
-        govLeftColumn ~~~ govCenterColumn ~~~ govRightColumn
+        journeyStages ~~~ governanceLane
     end
-    journey ~~~ governanceLane
 
     %% TODO: replace each "#" with the real link to that section/doc
     click demo href "https://github.com/davew-msft/dotagents/blob/main/cowork-demo/README.md" "Cowork Conversational AI Demo"
@@ -86,6 +89,7 @@ flowchart TB
     style govCenterColumn fill:transparent,stroke:transparent
     style govRightColumn fill:transparent,stroke:transparent
     style journey fill:#fafafa,stroke:#999,color:#111
+    style journeyStages fill:transparent,stroke:transparent
     style foundational fill:#e8f4f8,stroke:#2196ff,color:#111
     style team fill:#ffe0b2,stroke:#e65100,stroke-width:2px,color:#111
     style enterprise fill:#e1d5f0,stroke:#5e35b1,stroke-width:2px,color:#111
