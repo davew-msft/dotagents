@@ -112,7 +112,7 @@ _Just in case the links in the mermaid chart don't render..._
   * [How Do We Control Spend using this CoE model you advocate?](./spend/README.md)
   * [Build a CoE "Governance" Agent](./governance-agent/README.md) that follows the best practices of this repo.  
 
-Other Topics:  
+## Other Topics
 
 
 * [Fabric:  Skills, tips/tricks, etc](./fabric/README.md)
