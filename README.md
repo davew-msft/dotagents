@@ -48,8 +48,21 @@ flowchart TB
         foundational --> team --> enterprise
     end
 
-    governance["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Governance&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
-    journey ~~~ governance
+    subgraph governanceLane["<b>Governance</b>"]
+        direction LR
+        %% Invisible columns preserve the full-width lane and horizontal layout.
+        subgraph govLeftColumn[" "]
+            usagePolicy["How to Build an AI Usage Policy<br/>for Your Company"]
+        end
+        subgraph govCenterColumn[" "]
+            govSpacer["Cowork Conversational AI Demo"]
+        end
+        subgraph govRightColumn[" "]
+            governanceAgent["Build a CoE 'Governance' Agent<br/>(WIP)"]
+        end
+        govLeftColumn ~~~ govCenterColumn ~~~ govRightColumn
+    end
+    journey ~~~ governanceLane
 
     %% TODO: replace each "#" with the real link to that section/doc
     click demo href "https://github.com/davew-msft/dotagents/blob/main/cowork-demo/README.md" "Cowork Conversational AI Demo"
@@ -58,16 +71,20 @@ flowchart TB
     click cda href "https://github.com/davew-msft/vibe-analytics" "Conversational Data Analytics" _blank
     click teammate href "#" "Build a Teammate Agent"
     click foundry href "https://github.com/davew-msft/dotagents/blob/main/foundry-hosted/README.md" "Migrating a Cowork skill to a Foundry Hosted Agent"
-    click governance "#" "Governance"
+    click usagePolicy href "https://github.com/davew-msft/dotagents/blob/main/skills-list/ai-policy.md" "How to Build an AI Usage Policy for Your Company"
 
     classDef stage fill:#fff8e1,stroke:#e65100,stroke-width:2px,color:#111
     classDef enterpriseItem fill:#f5f0fb,stroke:#5e35b1,stroke-width:2px,color:#111
     classDef item fill:#e8f4f8,stroke:#2196ff,stroke-width:2px,color:#111
-    classDef gov fill:#ffdb00,stroke:#555,stroke-width:2px,color:#111
+    classDef laneAnchor fill:transparent,stroke:transparent,color:transparent
     class teammate stage
     class foundry enterpriseItem
-    class demo,prompts,skills,cda item
-    class governance gov
+    class demo,prompts,skills,cda,usagePolicy,governanceAgent item
+    class govSpacer laneAnchor
+    style governanceLane fill:#ffdb00,stroke:#555,stroke-width:2px,color:#111
+    style govLeftColumn fill:transparent,stroke:transparent
+    style govCenterColumn fill:transparent,stroke:transparent
+    style govRightColumn fill:transparent,stroke:transparent
     style journey fill:#fafafa,stroke:#999,color:#111
     style foundational fill:#e8f4f8,stroke:#2196ff,color:#111
     style team fill:#ffe0b2,stroke:#e65100,stroke-width:2px,color:#111
@@ -87,6 +104,8 @@ _Just in case the links in the mermaid chart don't render..._
 * Scaling to the Enterprise
   * [Migrating a cowork skill to a Foundry Hosted Agent](./foundry-hosted/README.md)
 * Governance
+  * [How to Build an AI Usage Policy for Your Company](./skills-list/ai-policy.md) that follows the best practices of this repo
+  * [Build a CoE "Governance" Agent]() that follows the best practices of this repo
 
 Other Topics:  
 
