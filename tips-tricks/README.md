@@ -95,6 +95,23 @@ Continuous Improvement:
 11. _Progressive Disclosure_.  Keep skills lean.  When cowork/ghcp are determining when to run a skill, only the YAML front matter is loaded into the context window, so theoretically there is no character limit to a skill file.  However, you can call "reference skills" within the skill that will give supporting information.  This is a great reusability trick too.  This is called _progressive disclosure_.  
 
 
+## Loop Engineering
+
+`Loop Engineering` is the practice of building automated, iterative prompts that check and guide your AI toward a goal instead of you manually prompting them step-by-step.  
+
+![alt text](image-1.png)
+
+I have my version of the [Loop Engineering skill here](../skills-list/skills/loop-prompt/SKILL.md).  
+
+Invoke it with `/loop-prompt` and the prompt.  Or 
+
+> Rewrite this prompt with a concrete feedback loop: 
+> Loop-engineer this writing prompt while preserving its word limit and output format: 
+
+This skill will show the new prompt with what it changed and why.  It is _instruction-only_ and will not execute.  
+
+TODO:  this is more or less an official Loop Engineering prompt flow.  However, having one for CRIT prompts would also be useful.  
+
 ## Links
 
 * [Microsoft's SQL Server Skills repo](https://github.com/microsoft/microsoft-sql/tree/main)
