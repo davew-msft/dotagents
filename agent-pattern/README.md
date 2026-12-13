@@ -46,14 +46,14 @@ The goals of an agent should be to:
 
 When building the agent, remember that an AI agent does its work via:
 * skills:  these correlate to the deliverables (in this case, _extract the requirements_) and can be thought of _discrete capabilities_.  
-* hooks:  enforces the workflow constraints/validations
+* hooks:  enforces the workflow constraints/validations/guardrails
 * rules:  inject behaviorial guardrails
 
 What we are doing is separating the WHATs from the HOWs.  This will result in an agent that is portable (I can run it ondemand or as part of a bigger automation), version-controlled, and unit testable.  
 
 The BA agent architecture follows a modular design pattern that separates agent definition from agent execution
 runtime. The Agent Module packages all domain expertise into four distinct components: hooks that enforce
-constraints and validations, automation rules that inject behavioral guardrails, inputs that define the data context,
+constraints and guardrails, automation rules that inject behavioral guardrails, inputs that define the data context,
 and skills that encapsulate discrete capabilities. This separation is critical, and the agent module is portable,
 version-controlled, and testable independently of the runtime environment.
 
