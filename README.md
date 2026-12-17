@@ -100,7 +100,8 @@ _Just in case the links in the mermaid chart don't render..._
 
 * Personal Productivity & Foundational Concepts
   * [Cowork Conversational AI Demo](./cowork-demo/README.md)
-  * [Helpful Prompt Tips & Tricks](./tips-tricks/README.md):  including how to get vscode/ghcp setup and working for you.  
+  * [Getting vscode/ghcp setup for you](./tips-tricks/ghcp-setup.md)
+  * [Helpful Prompt Tips & Tricks](./tips-tricks/README.md) 
   * [Useful Skills](./skills-list/README.md):  skills, etc that I find really interesting
   * [Conversational Data Analytics (Vibe Analytics)](https://github.com/davew-msft/vibe-analytics)
 * Scaling Personal Productivity to the Team

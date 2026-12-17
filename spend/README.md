@@ -46,4 +46,20 @@ Here's a screenshot of evaluating your solution using different models, ensuring
 
 ## Measure ROI
 
-Every org will do this differently.  
+Every org will do this differently.  The metric I like to use is `Capacity`.  If an AI solution provides x hours of mundane labor saved, that's great.  But somehow I need to REALLY measure what the user is doing with the spare capacity.  
+
+Said differently, in a Professional Services or Manufacturing company, the _KPI that matters_ is usually `utilization rate` (the inverse of spare capacity).  With an AI solution, if I'm gaining spare capacity, can I therefore increase my utilization rate elsewhere?  Because, this is what really matters.  
+
+## Does Microsoft provide tools to help with Spend Management and ROI?
+
+Yes.  This is all kinda new as of this writing so I'm not exactly sure what is enabled by default.  Agent 365 Business Analytics provides much of what you'll need:  
+
+![alt text](image-4.png)
+
+The above screenshot if from an internal test tenant but we can see, for instance, copilotusage by group.  
+
+![alt text](image-5.png)
+
+The above shows you metrics by Use Case.  
+
+I don't know too much about these screens other than _they are a thing_.  My suggestion is to get familiar with them.  

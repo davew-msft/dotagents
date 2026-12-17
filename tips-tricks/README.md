@@ -2,14 +2,7 @@
 
 > Here is a quick way to instantly write better skills.  When you are conversing with cowork/ghcp simply say "I want to follow the skill writing best practices in this file."  Then, over time, improve this set of skills for YOU.  
 
-## Getting vscode/github copilot setup
-
-Not every company will pay for you to leverage AI tools. 
-* _Remember:  vscode is free and their is a "free tier" to github copilot.  Start there.  Claude (Code and Cowork) have similar options_
-* Github copilot can leverage "azure-hosted" models.  This is MUCH CHEAPER than paying for ghcp which adds a _convenience premium_ to the raw token charges.  Using this _trick_ you can save some money if you are self-funding these initiatives.  
-* [this has a pretty good overview](https://vibehub.microsoft.com/app/learning-labs-github-copilot-job-aid) of how to set this up.  
-
-The other option is the [GitHub Copilot App](https://github.com/github/app/blob/main/README.md).  This is very popular and is kinda a cross between cowork and ghcp/vscode.  I don't use it personally, but others love it and is worth investigating.  
+  
 
 ## CRIT Prompts
 
@@ -49,6 +42,28 @@ If your agent, skill, or prompt does something suboptimally, don't fix the agent
 ### ...Associated to this..."ask for the rationale"
 
 If your agent, skill, or prompt writes bad code, gives a suboptimal output, uses the wrong coding standard, etc, always **ask for the rationale** rather than directly asking for a correction—this might lead to the discovery of an incorrect decision within your skill.  
+
+## Tips/Tricks to Write Better Prompts (avoid AI Slop)
+
+[Don't be a _meat proxy_](https://meatproxy.me/).  tldr:  learn to write better prompts where you are not just the _human in the middle_.  
+
+For high-stakes topics:
+
+> Slow down and increase rigor.  Do not lie or hallucinate.  When possible, cite verifiable non-AI sources.  If evidence is weak or absent, say so plainly.  
+
+> Treat AI outputs as inputs, not authority.  Protect my agentcy over speed and polish.  
+
+```text
+From now on, follow this rule automatically in every reply, whtout me asking:
+
+* If your answer is more than a few sentences AND contains any factual claim (a number, statistic, dollar amount), then before you finish you must:
+
+1. Check each such claim against a real source (a document, a link, or data I gave you).  Not your memory or a guess.  
+2. End the message with one short line saying how many you verified and where
+3. If you cannot verify something, dno NOT state it as fact, write it plainly and label it "UNVERIFIED" and list those at the end
+4. show the verifications in a verification table following the message output.  
+
+```
 
 ## Tips to Write Better Skills
 
