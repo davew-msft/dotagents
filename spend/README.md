@@ -44,11 +44,13 @@ Here's a screenshot of evaluating your solution using different models, ensuring
 
 ![alt text](image-3.png)
 
-## Measure ROI
+## Measure "ROI"
 
 Every org will do this differently.  The metric I like to use is `Capacity`.  If an AI solution provides x hours of mundane labor saved, that's great.  But somehow I need to REALLY measure what the user is doing with the spare capacity.  
 
 Said differently, in a Professional Services or Manufacturing company, the _KPI that matters_ is usually `utilization rate` (the inverse of spare capacity).  With an AI solution, if I'm gaining spare capacity, can I therefore increase my utilization rate elsewhere?  Because, this is what really matters.  
+
+> Last Note, remember that ROI is a _lagging indicator_.  You'll likely want to measure and capture value sooner.  
 
 ## Does Microsoft provide tools to help with Spend Management and ROI?
 
