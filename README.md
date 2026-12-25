@@ -119,6 +119,7 @@ _Just in case the links in the mermaid chart don't render..._
 * [Fabric:  Skills, tips/tricks, etc](./fabric/README.md)
   * things that are useful for folks using Fabric
   * [Fabric Apps (Rayfin) Information](./fabric-apps/README.md)
+  * "[Can I migrate x to Fabric with Conversational AI?](./fabric/migration.md)"
 * [Building Claudia](./claudia/README.md)
   * my overall AI assistant
   * this gives the general framework to build any _AI assistant_.  
