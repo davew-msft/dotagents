@@ -33,11 +33,12 @@ flowchart TB
             direction LR
             subgraph foundational["<b>Personal Productivity /<br/>Foundational Concepts</b>"]
                 direction TB
+                whatSkills["What are &quot;Skills&quot;"]
                 demo["Cowork Conversational AI Demo"]
                 prompts["Helpful Prompt Tips/Tricks"]
                 skills["Useful Skills"]
                 cda["Conversational Data Analytics<br/>(Vibe Analytics)"]
-                demo ~~~ prompts ~~~ skills ~~~ cda
+                whatSkills ~~~ demo ~~~ prompts ~~~ skills ~~~ cda
             end
             subgraph team["<b>Scaling Personal Productivity<br/>to the Team</b>"]
                 direction TB
@@ -68,6 +69,7 @@ flowchart TB
     end
 
     %% TODO: replace each "#" with the real link to that section/doc
+    click whatSkills href "https://github.com/davew-msft/dotagents/blob/main/what-are-skills/README.md" "What are Skills"
     click demo href "https://github.com/davew-msft/dotagents/blob/main/cowork-demo/README.md" "Cowork Conversational AI Demo"
     click prompts href "https://github.com/davew-msft/dotagents/blob/main/tips-tricks/README.md" "Prompts"
     click skills href "https://github.com/davew-msft/dotagents/blob/main/skills-list/README.md" "Skills"
@@ -83,7 +85,7 @@ flowchart TB
     classDef item fill:#e8f4f8,stroke:#2196ff,stroke-width:2px,color:#111
     class teammate stage
     class foundry enterpriseItem
-    class demo,prompts,skills,cda,usagePolicy,spend,governanceAgent item
+    class whatSkills,demo,prompts,skills,cda,usagePolicy,spend,governanceAgent item
     style governanceLane fill:#ffdb00,stroke:#555,stroke-width:2px,color:#111
     style govLeftColumn fill:transparent,stroke:transparent
     style govCenterColumn fill:transparent,stroke:transparent
@@ -99,6 +101,7 @@ flowchart TB
 _Just in case the links in the mermaid chart don't render..._  
 
 * Personal Productivity & Foundational Concepts
+  * [What are "Skills"](./what-are-skills/README.md)
   * [Cowork Conversational AI Demo](./cowork-demo/README.md)
   * [Getting vscode/ghcp setup for you](./tips-tricks/ghcp-setup.md)
   * [Helpful Prompt Tips & Tricks](./tips-tricks/README.md) 
